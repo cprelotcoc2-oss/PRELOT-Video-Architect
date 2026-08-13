@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Never commit the API key
+config/secrets.json
+
+projects/
+_archive_prototype/
